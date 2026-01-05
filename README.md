@@ -10,7 +10,7 @@ $ gcc main.c vm.c -o ds3fps
 
 ## usage
 ```
-$ ./ds3fps 
+$ ./ds3fps <fps>
 ```
 i think it's best to lock the framerate to something you can smoothly run. say you're locking at 240 but struggle to reach 150fps, it would be "safe" to lock at 120fps.
 iirc sekiro had its weirdness when the fps was fluctuating, i don't know if this also the case for other fromsoft titles.
